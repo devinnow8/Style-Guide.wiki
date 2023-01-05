@@ -1,7 +1,7 @@
 # Html and css Documentation:
 ### HTML Basic Things you Should Follow:
 
-**Tags**
+### Tags
 
   * Heading Tags(h1, h2,h3,h4,h5,h6) :
     *  Always use `h1` in top of the page for its good for SEO purpose.
@@ -10,7 +10,7 @@
   * Paragraph Tag (p):
     * The `p` element defines a paragraph : Always define paragraph in `p` tag
 
-**Formatting Elements**
+### Formatting Elements
 
   `b` - Bold text
   `strong` - Important text
@@ -24,4 +24,19 @@
   `sup` - Superscript text
    * Always use <small> tag for smaller text
    * Always use <mark> tag instead of <span> for highlighting text
-   * Always use <address> tag instead of li or p tag
+   * Always use <address> t## ag instead of li or p tag
+
+### Semantic elements
+   Semantic elements have meaningful names which tells about type of content. 
+   For example header, footer, table, … etc. HTML5 introduces many 
+   semantic elements as  mentioned below which make the code easier to write and understand for the developer as well as instructs the browser 
+   on how to treat them. 
+
+![](https://i.ytimg.com/vi/dMAdBe4_2u4/maxresdefault.jpg)
+
+**Use `Semantic` elements for main sections instead of `div`**
+
+
+
+
+
