@@ -56,8 +56,6 @@
    Use ul and li tags to create listing not used div or span ## 
 
 # CSS Basic Things you Should Follow
-## Naming Conventions
-   instead of this .cardBox use .card-box
-   use ID selector The element on the page with the specified ID.
-   On a given HTML page, each id value should be unique.
+### Naming Conventions
+   .instead of this .cardBox use .card-box.
 
