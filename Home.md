@@ -43,9 +43,9 @@
   * alt - Specifies an alternate text for the image, if the image for some reason cannot be displayed
 
 ## button Tag
-   Inside a `button` element you can put text (and tags like `i`, `b`, `strong`, `br`, `img`, etc.). That is not possible with a button 
+   * Inside a `button` element you can put text (and tags like `i`, `b`, `strong`, `br`, `img`, etc.). That is not possible with a button 
    created with the `input` element!
-   if create button only using button tag not div tag and avoid to give height very very needed u can give hight otherwise use padding
+   * when create button only using button tag not div tag and avoid to give height very very needed u can give hight otherwise use padding
 
 ## HTML Tables
    HTML tables allow web developers to arrange data into rows and columns
@@ -53,11 +53,16 @@
    To make a cell span over multiple columns, use the colspan attribute
 
 ## list
-   Use ul and li tags to create listing not used div or span ## 
+   * Use ul and li tags to create listing not used div or span ## 
 
 # CSS Basic Things you Should Follow
 ### Naming Conventions
-   .instead of this .cardBox use .card-box.
+   * instead of this .cardBox use .card-box.
 ### CSS Selectors
-   use ID selector The element on the page with the specified ID.
+   * use ID selector The element on the page with the specified ID.
    On a given HTML page, each id value should be unique.
+### Class Naming
+* Use meaningful or generic class names
+* Names that are specific and reflect the purpose of the element should be preferred as these are most understandable and the least likely to change.
+### Important Declarations
+* Avoid using !important declarations.
