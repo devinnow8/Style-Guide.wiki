@@ -12,8 +12,8 @@
 
 ### Formatting Elements
 
-  `b` - Bold text
-  `strong` - Important text
+  `b` - defines bold text, without any extra importance.
+  `strong` - strong importance
   `i` - Italic text
   `em` - Emphasized text
   `mark` - Marked text
@@ -22,9 +22,10 @@
   `ins` - Inserted text
   `sub` - Subscript text
   `sup` - Superscript text
-   * Always use <small> tag for smaller text
-   * Always use <mark> tag instead of <span> for highlighting text
-   * Always use <address> t## ag instead of li or p tag
+
+   * Always use `small` tag for smaller text
+   * Always use `mark` tag instead of <span> for highlighting text
+   * Always use `address` tag instead of li or p tag
 
 ### Semantic elements
    Semantic elements have meaningful names which tells about type of content. 
