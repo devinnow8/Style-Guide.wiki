@@ -58,4 +58,6 @@
 # CSS Basic Things you Should Follow
 ### Naming Conventions
    .instead of this .cardBox use .card-box.
-
+### CSS Selectors
+   use ID selector The element on the page with the specified ID.
+   On a given HTML page, each id value should be unique.
