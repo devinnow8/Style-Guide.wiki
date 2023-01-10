@@ -2,14 +2,14 @@
 ### HTML Basic Things you Should Follow:
 
 ### Tags
-
+![](https://www.tutorialstonight.com/assets/html/html-tag-types.webp)
   * Heading Tags(h1, h2,h3,h4,h5,h6) :
     *  Always use `h1` in top of the page for its good for SEO purpose.
     *  There is only one `h1` in one page
-  
+![](https://i.ytimg.com/vi/40U_CIvIMGU/maxresdefault.jpg)
   * Paragraph Tag (p):
     * The `p` element defines a paragraph : Always define paragraph in `p` tag
-
+![](https://miro.medium.com/max/897/1*7wzysqclJLByh6qT1yqAnQ.png)
 ### Formatting Elements
 
   `b` - defines bold text, without any extra importance.
@@ -65,4 +65,7 @@
 * Use meaningful or generic class names
 * Names that are specific and reflect the purpose of the element should be preferred as these are most understandable and the least likely to change.
 ### Important Declarations
-* Avoid using !important declarations.
+* Avoid using !important declarations. Use !important when there no other way to overwrite the css.
+
+
+
