@@ -77,3 +77,6 @@ The following simple layout designs are either difficult or impossible to achiev
 * Vertically centering a block of content inside its parent.
 * Making all the children of a container take up an equal amount of the available width/height, regardless of how much width/height is available.
 ![Screenshot 2023-01-11 at 10 30 32 AM](https://user-images.githubusercontent.com/77486603/211721674-ee76a434-d0b5-451c-9cfa-7a01f77b1513.png)
+### SCSS
+* If you are developing a new project from scratch, make sure you are define varaibles. Suppose you are changing your theme color so you only need change variable color only in one place that change will be reflect in whole project.
+
