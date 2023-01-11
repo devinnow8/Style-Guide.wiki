@@ -79,4 +79,5 @@ The following simple layout designs are either difficult or impossible to achiev
 ![Screenshot 2023-01-11 at 10 30 32 AM](https://user-images.githubusercontent.com/77486603/211721674-ee76a434-d0b5-451c-9cfa-7a01f77b1513.png)
 ### SCSS
 * If you are developing a new project from scratch, make sure you are define varaibles. Suppose you are changing your theme color so you only need change variable color only in one place that change will be reflect in whole project.
+* Use inheritance method of scss to avoid repeating css. In every project one or two button will have same design so.
 
