@@ -65,8 +65,10 @@
 * Use meaningful or generic class names
 * Names that are specific and reflect the purpose of the element should be preferred as these are most understandable and the least likely to change.
 ### Best Practice
-* Avoid using !important declarations. Use !important when there no other way to overwrite the css.
+* Avoid using `!important` declarations. Use `!important` when there no other way to overwrite the css.
 * Suppose if you are using bootstrap you can use bootstrap inline classes as you can use (eg: margin, padding, height etc.)
+### Use of Media Query
+* If you are using @media (min-width: 576px) - this means css 
 ### Flexbox
 * [Flexbox](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout) is a one-dimensional layout method for arranging items in rows or columns. Items flex (expand) to fill additional space or shrink to fit into smaller spaces
 ### Why Flexbox ?
