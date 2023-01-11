@@ -80,4 +80,5 @@ The following simple layout designs are either difficult or impossible to achiev
 ### SCSS
 * If you are developing a new project from scratch, make sure you are define varaibles. Suppose you are changing your theme color so you only need change variable color only in one place that change will be reflect in whole project.
 * Use inheritance method of scss to avoid repeating css. In every project one or two button will have same design so.
+* Use mixins for avoiding repeating common UI.
 
