@@ -2,14 +2,14 @@
 ### HTML Basic Things you Should Follow:
 
 ### Tags
-
+![](https://www.tutorialstonight.com/assets/html/html-tag-types.webp)
   * Heading Tags(h1, h2,h3,h4,h5,h6) :
     *  Always use `h1` in top of the page for its good for SEO purpose.
     *  There is only one `h1` in one page
-  
+![](https://i.ytimg.com/vi/40U_CIvIMGU/maxresdefault.jpg)
   * Paragraph Tag (p):
     * The `p` element defines a paragraph : Always define paragraph in `p` tag
-
+![](https://miro.medium.com/max/897/1*7wzysqclJLByh6qT1yqAnQ.png)
 ### Formatting Elements
 
   `b` - defines bold text, without any extra importance.
@@ -65,8 +65,11 @@
 * Use meaningful or generic class names
 * Names that are specific and reflect the purpose of the element should be preferred as these are most understandable and the least likely to change.
 ### Important Declarations
-* Avoid using !important declarations. 
-### Media query in CSS
-* If you write this media query @media (max-width: 576px) - this means all css changes will comes under 576px
-* If you write this media query @media (min-width: 576px) - this means all css changes will reflect after 576px
-* If you write this media query @media (min-width: 576px) and (max-width: 576px) - this means changes will be reflect from 576 to 992
+* Avoid using !important declarations. Use !important when there no other way to overwrite the css.
+### Flexbox
+* [Flexbox](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout) is a one-dimensional layout method for arranging items in rows or columns. Items flex (expand) to fill additional space or shrink to fit into smaller spaces
+### Why Flexbox ?
+The following simple layout designs are either difficult or impossible to achieve with such tools in any kind of convenient, flexible way
+* Vertically centering a block of content inside its parent.
+* Making all the children of a container take up an equal amount of the available width/height, regardless of how much width/height is available.
+![Screenshot 2023-01-11 at 10 30 32 AM](https://user-images.githubusercontent.com/77486603/211721674-ee76a434-d0b5-451c-9cfa-7a01f77b1513.png)
