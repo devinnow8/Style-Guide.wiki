@@ -67,6 +67,7 @@
 ### Best Practice
 * Avoid using `!important` declarations. Use `!important` when there no other way to overwrite the css.
 * Suppose if you are using bootstrap you can use bootstrap inline classes as you can use (eg: margin, padding, height etc.)
+* Don't use your own custom class in `row`, `container`, give your own custom class after row or container
 ### Use of Media Query
 * If you are using @media (min-width: 576px) - this means all css properties will be reflect greater than and equal to 576px
 * If you are using @media (max-width: 576px) - this means all css properties will be reflect less than and equal to 576px
