@@ -69,15 +69,16 @@
 * Suppose if you are using bootstrap you can use bootstrap inline classes as you can use (eg: margin, padding, height etc.)
 * Don't use your own custom class in `row`, `container`, give your own custom class after row or container
 ### Use of Media Query
+![](https://miro.medium.com/max/1400/1*wbzR91Dii_SN9_GBEKeg1Q.png)
 * If you are using @media (min-width: 576px) - this means all css properties will be reflect greater than and equal to 576px
 * If you are using @media (max-width: 576px) - this means all css properties will be reflect less than and equal to 576px
-### Flexbox
+### Flexbox and Grid
+![](https://res.cloudinary.com/practicaldev/image/fetch/s--QberGicR--/c_imagga_scale,f_auto,fl_progressive,h_900,q_auto,w_1600/https://ishadeed.com/assets/grid-flex/grid-vs-flexbox-1.png)
 * [Flexbox](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout) is a one-dimensional layout method for arranging items in rows or columns. Items flex (expand) to fill additional space or shrink to fit into smaller spaces
 ### Why Flexbox ?
 The following simple layout designs are either difficult or impossible to achieve with such tools in any kind of convenient, flexible way
 * Vertically centering a block of content inside its parent.
 * Making all the children of a container take up an equal amount of the available width/height, regardless of how much width/height is available.
-![Screenshot 2023-01-11 at 10 30 32 AM](https://user-images.githubusercontent.com/77486603/211721674-ee76a434-d0b5-451c-9cfa-7a01f77b1513.png)
 ### SCSS
 * If you are developing a new project from scratch, make sure you are define varaibles. Suppose you are changing your theme color so you only need change variable color only in one place that change will be reflect in whole project.
 * Use inheritance method of scss to avoid repeating css. In every project one or two button will have same design so.
